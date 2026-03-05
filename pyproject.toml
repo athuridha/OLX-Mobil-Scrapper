@@ -1,0 +1,23 @@
+[project]
+name = "olx-pro-scraper"
+version = "3.0.0"
+description = "Parallel multi-browser scraper untuk mobil bekas OLX Indonesia"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+dependencies = [
+    "PySide6>=6.5.0",
+    "selenium>=4.10.0",
+    "webdriver-manager>=4.0.0",
+]
+
+[project.scripts]
+olx-scraper = "olx_scraper:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["olx_scraper*"]
