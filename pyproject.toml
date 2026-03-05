@@ -1,6 +1,6 @@
 [project]
 name = "olx-pro-scraper"
-version = "3.0.0"
+version = "1.0.0"
 description = "Parallel multi-browser scraper untuk mobil bekas OLX Indonesia"
 readme = "README.md"
 requires-python = ">=3.10"

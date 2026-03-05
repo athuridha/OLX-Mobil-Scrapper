@@ -2,7 +2,7 @@
 OLX Pro Scraper — Parallel Multi-Browser Scraper untuk Mobil Bekas OLX.
 """
 
-__version__ = "3.0.0"
+__version__ = "1.0.0"
 __app_name__ = "OLX Pro Scraper"
 
 
